@@ -1,0 +1,29 @@
+{
+  "name": "水排序拼图",
+  "appid": "",
+  "description": "玻璃瓶质感的水排序拼图，支持 H5 与微信小程序",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "touristappid",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "水排序拼图",
+    "router": {
+      "mode": "hash"
+    },
+    "devServer": {
+      "port": 5173,
+      "host": "0.0.0.0"
+    }
+  },
+  "vueVersion": "3"
+}
